@@ -1771,3 +1771,40 @@ body:has(dialog[open]) {
         width: 106px
     }
 }
+
+
+/* Header PNG logo: independent of global image and SVG icon rules. */
+.header .brand-logo {
+    width: clamp(150px, 11vw, 176px);
+    max-width: 100%;
+    align-items: center;
+    line-height: 0;
+}
+
+.header .brand-logo > .brand-logo-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 54px;
+    object-fit: contain;
+    object-position: left center;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .header .brand-logo { width: 142px; }
+    .header .brand-logo > .brand-logo-image {
+        max-height: 48px;
+        object-position: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .header .brand-logo { width: 120px; }
+    .header .brand-logo > .brand-logo-image { max-height: 45px; }
+}
+
+@media (max-width: 360px) {
+    .header .brand-logo { width: 106px; }
+    .header .brand-logo > .brand-logo-image { max-height: 42px; }
+}
