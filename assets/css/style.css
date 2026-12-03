@@ -109,7 +109,7 @@ em {
     letter-spacing: -.065em
 }
 
-svg:not(.svg-library) {
+svg:not(.svg-library):not(.brand-logo-svg) {
     width: 21px;
     height: 21px;
     fill: none;
@@ -217,7 +217,7 @@ svg:not(.svg-library) {
     display: inline-flex;
     justify-self: start;
     align-items: center;
-    width: clamp(124px, 10vw, 172px);
+    width: clamp(144px, 11vw, 176px);
     max-width: 100%;
     color: var(--ink)
 }
@@ -226,10 +226,19 @@ svg:not(.svg-library) {
     line-height: 0
 }
 
-.brand-logo-svg {
+/* The brand mark is a logo, not a 21px interface icon. */
+.wordmark .brand-logo-svg {
     display: block;
     width: 100%;
-    height: auto
+    height: auto;
+    max-height: 64px;
+    flex: none;
+    overflow: visible
+}
+
+.header .brand-logo {
+    flex-shrink: 0;
+    color: var(--ink)
 }
 
 .logo-dot {
@@ -993,39 +1002,36 @@ svg:not(.svg-library) {
     min-height: 53px
 }
 
-.fit-layout {
+/* Portrait-first fit guide: keep the denim silhouette visible. */
+#fit .fit-layout {
     display: grid;
-    grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+    grid-template-columns: clamp(250px, 36%, 440px) minmax(0, 1fr);
     background: var(--cream);
     min-height: 450px;
     overflow: hidden
 }
 
-.fit-image {
+#fit .fit-image {
     position: relative;
-    background: linear-gradient(180deg, #eee7dc 0%, #e4dccf 100%);
+    aspect-ratio: 7 / 10;
+    min-width: 0;
+    background: #e5e1d9;
     overflow: hidden
 }
 
-.fit-image::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, 0) 22%, rgba(0, 0, 0, 0) 78%, rgba(0, 0, 0, .04));
-    pointer-events: none
-}
-
-.fit-image img {
+#fit .fit-image img {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 18%
+    object-position: center center;
+    transform: none;
+    transition: none
 }
 
-.fit-image:hover img {
-    transform: none
+#fit .fit-image img.image-fallback {
+    object-fit: contain
 }
 
 .fit-content {
@@ -1436,9 +1442,14 @@ svg:not(.svg-library) {
     padding-bottom: 50px
 }
 
-.footer-logo {
-    width: clamp(156px, 13vw, 220px);
+.footer .brand-logo {
+    width: clamp(176px, 15vw, 220px);
+    color: var(--paper);
     margin-bottom: 18px
+}
+
+.footer .brand-logo-svg {
+    max-height: 96px
 }
 
 .footer-grid h3 {
@@ -1717,4 +1728,46 @@ body:has(dialog[open]) {
 .quick-picture .image-fallback,
 .fit-image .image-fallback {
     object-fit: contain
+}
+
+
+/* Scoped responsive corrections; existing responsive.css stays intact. */
+@media (max-width: 900px) {
+    .header .brand-logo {
+        width: 142px
+    }
+
+    #fit .fit-layout {
+        grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+        min-height: 0
+    }
+}
+
+@media (max-width: 650px) {
+    .header .brand-logo {
+        width: 120px
+    }
+
+    .header .brand-logo-svg {
+        max-height: 52px
+    }
+
+    .footer .brand-logo {
+        width: 176px
+    }
+
+    #fit .fit-layout {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0
+    }
+
+    #fit .fit-image {
+        aspect-ratio: 7 / 10
+    }
+}
+
+@media (max-width: 360px) {
+    .header .brand-logo {
+        width: 106px
+    }
 }
