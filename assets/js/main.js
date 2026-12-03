@@ -164,7 +164,7 @@ function renderPanel() {
   const title = $('#panel-title');
 
   if (panelType === 'menu') {
-    title.textContent = 'Explore TDC';
+    title.textContent = 'Explore FH';
     body.innerHTML = `<nav class="panel-menu"><a href="#new-in">New arrivals</a><a href="#denim">Denim</a><a href="#linen">Linen</a><a href="#essentials">Essentials</a><a href="#fit">Find your fit</a><a href="#kids">Kids</a><a href="#accessories">Accessories</a><a href="#style">The journal</a><button data-panel="wishlist">Wishlist (${wishes.length})</button><a href="https://thedenimcompany.pk/account">Account ↗</a></nav>`;
   } else if (panelType === 'search') {
     title.textContent = 'Search the collection';
