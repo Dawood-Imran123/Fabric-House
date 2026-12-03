@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"><meta name="viewport"
+            content="width=device-width, initial-scale=1"><meta
+            name="theme-color" content="#182c3b">
+        <meta name="description"
+            content="Explore denim, linen and everyday essentials in a new editorial shopping experience from The Denim Company.">
+        <title>The Denim Company — Made to be different</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com"><link
+            rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet" href="assets/css/style.css"><link
+            rel="stylesheet" href="assets/css/responsive.css">
+        <script defer
+            src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script><script
+            defer
+            src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+        <script defer src="assets/js/products.js"></script><script defer
+            src="assets/js/main.js"></script><script defer
+            src="assets/js/animations.js"></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <svg class="svg-library" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"><symbol id="i-search" viewBox="0 0 24 24"><circle
+                    cx="10.5" cy="10.5" r="6.5" /><path
+                    d="m16 16 5 5" /></symbol><symbol id="i-heart"
+                viewBox="0 0 24 24"><path
+                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" /></symbol><symbol
+                id="i-bag" viewBox="0 0 24 24"><path
+                    d="M4 8h16l1 13H3L4 8Z M8 9V6a4 4 0 0 1 8 0v3" /></symbol><symbol
+                id="i-menu" viewBox="0 0 24 24"><path
+                    d="M3 6h18M3 12h18M3 18h18" /></symbol><symbol id="i-close"
+                viewBox="0 0 24 24"><path
+                    d="m5 5 14 14M19 5 5 19" /></symbol><symbol id="i-arrow"
+                viewBox="0 0 24 24"><path
+                    d="M3 12h17m-7-7 7 7-7 7" /></symbol><symbol id="i-up"
+                viewBox="0 0 24 24"><path
+                    d="M5 19 19 5M5 5h14v14" /></symbol><symbol id="i-left"
+                viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></symbol><symbol
+                id="i-right" viewBox="0 0 24 24"><path
+                    d="m9 5 7 7-7 7" /></symbol><symbol id="i-plus"
+                viewBox="0 0 24 24"><path
+                    d="M12 5v14M5 12h14" /></symbol><symbol id="i-minus"
+                viewBox="0 0 24 24"><path d="M5 12h14" /></symbol><symbol
+                id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7"
+                    r="4" /><path
+                    d="M4 21v-2a8 8 0 0 1 16 0v2" /></symbol></svg>
+        <div
+            class="announcement d-flex align-items-center justify-content-center"><span>THE
+                NEW SEASON IS HERE</span><span class="announce-dot">✳</span><a
+                href="#new-in">Discover the latest arrivals
+                <span>↗</span></a></div>
+        <header class="header" id="header"><div class="nav-shell shell">
+                <button class="icon-btn mobile-menu" data-panel="menu"
+                    aria-label="Open menu"><svg><use
+                            href="#i-menu" /></svg></button>
+                <a class="wordmark" href="#top"
+                    aria-label="The Denim Company home"><span>THE
+                        DENIM</span><span>COMPANY<span
+                            class="logo-dot">.</span></span></a>
+                <nav class="desktop-nav" aria-label="Main navigation"><a
+                        href="#new-in">New In</a><button id="mega-toggle"
+                        aria-expanded="false" aria-controls="mega">Collections
+                        <span class="chev">⌄</span></button><a href="#fit">Find
+                        Your Fit</a><a href="#kids">Kids</a><a
+                        href="#accessories">Accessories</a><a href="#style">The
+                        Journal</a></nav>
+                <div class="nav-actions d-flex align-items-center"><button
+                        class="icon-btn" data-panel="search"
+                        aria-label="Search"><svg><use
+                                href="#i-search" /></svg></button><a
+                        class="icon-btn account"
+                        href="https://thedenimcompany.pk/account"
+                        aria-label="Account"><svg><use
+                                href="#i-user" /></svg></a><button
+                        class="icon-btn wish-nav" data-panel="wishlist"
+                        aria-label="Wishlist"><svg><use
+                                href="#i-heart" /></svg><span id="wish-count"
+                            class="count">0</span></button><button
+                        class="icon-btn" data-panel="bag"
+                        aria-label="Shopping bag"><svg><use
+                                href="#i-bag" /></svg><span id="bag-count"
+                            class="count">0</span></button></div>
+            </div><div id="mega" class="mega shell" hidden><div><span
+                        class="eyebrow">01 / Explore</span><a href="#new-in"
+                        data-filter-link="All">New arrivals</a><a
+                        href="#best">Best sellers</a><a href="#fit">Find your
+                        fit</a></div><div><span class="eyebrow">02 /
+                        Collections</span><a href="#denim">Denim</a><a
+                        href="#linen">Linen</a><a
+                        href="#essentials">Essentials</a><a
+                        href="#kids">Kids</a><a
+                        href="#accessories">Accessories</a></div><a
+                    class="mega-image media" href="#denim"><img
+                        data-image="denim" alt="Denim collection"><span>THE
+                        DENIM EDIT ↗</span></a></div></header>
+        <main id="main"><div id="top"></div>
+            <section class="hero" aria-label="Seasonal campaigns"><div
+                    class="hero-copy"><div class="hero-top eyebrow"><span
+                            class="tiny-dot"></span><span id="hero-kicker">THE
+                            NEW DENIM ERA</span><span class="hero-index"
+                            id="hero-index">01 / 03</span></div><div
+                        class="hero-main"><p class="eyebrow hero-label"
+                            id="hero-label">THE EVERYDAY / REIMAGINED</p><h1
+                            id="hero-title">Made to<br>be
+                            <em>different.</em></h1><p
+                            id="hero-description">Modern silhouettes. Authentic
+                            textures. A wardrobe that moves with you, wherever
+                            life takes you.</p><a class="btn-solid"
+                            id="hero-link" href="#new-in">Explore the collection
+                            <svg><use href="#i-up" /></svg></a></div><div
+                        class="hero-bottom"><div class="slide-indicators"
+                            id="slide-indicators"
+                            aria-label="Choose campaign"></div><span
+                            class="micro">DESIGNED FOR YOUR
+                            EVERYDAY.</span></div></div><div
+                    class="hero-visual media"><img id="hero-image"
+                        data-image="hero"
+                        alt="The Denim Company seasonal campaign"
+                        fetchpriority="high"><span class="hero-visual-label">TDC
+                        <span> / </span> THE EDIT</span><div
+                        class="hero-photo-bottom"><span
+                            id="hero-photo-caption">01 — DENIM / IN
+                            MOTION</span><div class="slide-controls"><button
+                                id="hero-prev"
+                                aria-label="Previous campaign"><svg><use
+                                        href="#i-left" /></svg></button><button
+                                id="hero-next"
+                                aria-label="Next campaign"><svg><use
+                                        href="#i-right" /></svg></button></div></div></div></section>
+            <div class="ticker" aria-label="Brand collections"><div
+                    class="ticker-track" aria-hidden="true"><span>DENIM WITHOUT
+                        LIMITS</span><b>✳</b><span>EVERYDAY,
+                        ELEVATED</span><b>✳</b><span>MADE TO
+                        MOVE</span><b>✳</b><span>DENIM WITHOUT
+                        LIMITS</span><b>✳</b><span>EVERYDAY,
+                        ELEVATED</span><b>✳</b><span>MADE TO
+                        MOVE</span><b>✳</b></div></div>
+            <section class="section shell" id="collections"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">01 / THE COLLECTIONS</p><h2>Find
+                            your <em>everyday.</em></h2></div><p
+                        class="section-intro">Three distinct expressions. One
+                        effortless wardrobe. Discover the pieces that feel like
+                        you.</p></div><div class="collection-grid"><a
+                        class="collection-card media reveal" href="#denim"><img
+                            data-image="denim" alt="Denim collection"
+                            loading="lazy"><span class="card-index">01 /
+                            DENIM</span><div
+                            class="collection-caption"><div><small>THE
+                                    ORIGINAL</small><h3>Denim.</h3></div><span
+                                class="round-arrow"><svg><use
+                                        href="#i-up" /></svg></span></div></a><a
+                        class="collection-card media reveal" href="#linen"><img
+                            data-image="linen" alt="Linen collection"
+                            loading="lazy"><span class="card-index">02 /
+                            LINEN</span><div
+                            class="collection-caption"><div><small>LIGHT BY
+                                    NATURE</small><h3>Linen.</h3></div><span
+                                class="round-arrow"><svg><use
+                                        href="#i-up" /></svg></span></div></a><a
+                        class="collection-card media reveal"
+                        href="#essentials"><img data-image="essentials"
+                            alt="Everyday essentials" loading="lazy"><span
+                            class="card-index">03 / ESSENTIALS</span><div
+                            class="collection-caption"><div><small>LESS, BUT
+                                    BETTER</small><h3>Essentials.</h3></div><span
+                                class="round-arrow"><svg><use
+                                        href="#i-up" /></svg></span></div></a></div></section>
+            <section class="section shell products-section" id="new-in"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">02 / JUST LANDED</p><h2>Fresh off
+                            <em>the rail.</em></h2></div><a class="text-link"
+                        href="https://thedenimcompany.pk/collections/new-arrivals">View
+                        all new arrivals <svg><use
+                                href="#i-up" /></svg></a></div><div
+                    class="product-toolbar d-flex"><div class="filters"
+                        id="filters" aria-label="Filter products"></div><div
+                        class="product-arrows"><button class="circle-btn"
+                            data-scroll="-1" data-target="product-grid"
+                            aria-label="Previous products"><svg><use
+                                    href="#i-left" /></svg></button><button
+                            class="circle-btn" data-scroll="1"
+                            data-target="product-grid"
+                            aria-label="Next products"><svg><use
+                                    href="#i-right" /></svg></button></div></div><div
+                    class="product-grid" id="product-grid"
+                    aria-live="polite"></div></section>
+            <section id="denim" class="editorial"><div
+                    class="editorial-photo media"><img data-image="best"
+                        alt="Denim fashion campaign" loading="lazy"><span
+                        class="photo-tag">TDC / FIELD NOTES 01</span></div><div
+                    class="editorial-copy reveal"><p class="eyebrow">03 / BUILT
+                        AROUND DENIM</p><h2>Not just<br>jeans.<br><em>A way of
+                            life.</em></h2><p>From the first wear to the
+                        hundredth. Discover washes, shapes and textures that
+                        make every day your own.</p><a href="#fit"
+                        class="btn-light">Discover denim <svg><use
+                                href="#i-up" /></svg></a><div
+                        class="editorial-foot"><span>FORM / FUNCTION /
+                            FEEL</span><span>01—04</span></div></div></section>
+            <section class="section shell" id="fit"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">04 / THE FIT GUIDE</p><h2>It's all
+                            in <em>the fit.</em></h2></div><p
+                        class="section-intro">Choose your silhouette. Find the
+                        shape that feels right for the way you
+                        move.</p></div><div id="fit-tabs" class="fit-tabs"
+                    role="group" aria-label="Choose denim fit"></div><div
+                    class="fit-layout"><div class="fit-image media"><img
+                            id="fit-image" data-image="baggy"
+                            alt="Baggy fit denim" loading="lazy"></div><div
+                        class="fit-content"><span class="eyebrow"
+                            id="fit-number">01 / THE FIT</span><h3
+                            id="fit-title">Baggy.</h3><p id="fit-desc">A
+                            generous shape with room through the leg. Easy
+                            movement and a relaxed streetwear feel.</p><div
+                            class="fit-scale"><span>FITTED</span><span>RELAXED</span><div><i
+                                    id="fit-marker"></i></div></div><button
+                            class="btn-solid" id="fit-shop">Shop this fit
+                            <svg><use href="#i-up" /></svg></button><p
+                            class="micro">Fit descriptions are styling guidance,
+                            not body measurements.</p></div></div></section>
+            <section class="linen" id="linen"><div class="linen-copy reveal"><p
+                        class="eyebrow">05 / THE LINEN EDIT</p><h2>Slow
+                        days.<br><em>Light layers.</em></h2><p>Breathable
+                        textures, relaxed proportions and understated colours. A
+                        lighter approach to getting dressed.</p><a
+                        class="btn-solid"
+                        href="https://thedenimcompany.pk/pages/baggy-pant-size-chart?view=linen">Explore
+                        linen <svg><use href="#i-up" /></svg></a></div><div
+                    class="linen-photo media"><img data-image="linen"
+                        alt="Linen collection campaign" loading="lazy"><span
+                        class="photo-tag">THE ART OF EASE /
+                        02</span></div></section>
+            <section class="section shell" id="best"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">06 / THE FAVOURITES
+                            EDIT</p><h2>Wear. Repeat.
+                            <em>Repeat.</em></h2></div><a class="text-link"
+                        href="https://thedenimcompany.pk/collections/best-sellers">Explore
+                        best sellers <svg><use
+                                href="#i-up" /></svg></a></div><div
+                    class="product-grid static-grid"
+                    id="best-grid"></div></section>
+            <section class="look section shell" id="look"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">07 / STYLE IN PRACTICE</p><h2>Shop
+                            <em>the look.</em></h2></div><p
+                        class="section-intro">A little inspiration goes a long
+                        way. Explore the pieces behind the look.</p></div><div
+                    class="look-layout"><div class="look-photo media"><img
+                            data-image="jacket"
+                            alt="Denim hooded jacket styling"
+                            loading="lazy"><button class="hotspot"
+                            data-quick="jacket"
+                            aria-label="Shop denim hooded jacket"><svg><use
+                                    href="#i-plus" /></svg></button><span
+                            class="photo-tag">LOOK 01 / OFF
+                            DUTY</span></div><div class="look-info"><p
+                            class="eyebrow">THE OFF-DUTY
+                            UNIFORM</p><h3>Better<br><em>together.</em></h3><p>Layer
+                            denim on denim, or break it up with a simple
+                            neutral. Build a look that feels effortless.</p><div
+                            id="look-items"></div><button class="text-link"
+                            data-quick="jacket">Explore the featured piece
+                            <svg><use
+                                    href="#i-up" /></svg></button></div></div></section>
+            <section class="statement"><p class="eyebrow reveal">08 / THE TDC
+                    MINDSET</p><h2 class="reveal">Good clothes.<br> <em>Real
+                        life.</em><br>No rules<span>.</span></h2><p
+                    class="reveal">Style isn't about fitting in. It's about
+                    feeling like yourself.</p><a class="text-link reveal"
+                    href="#collections">Discover your everyday <svg><use
+                            href="#i-up" /></svg></a></section>
+            <section class="section shell" id="essentials"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">09 / THE DAILY EDIT</p><h2>Simply
+                            <em>essential.</em></h2></div><p
+                        class="section-intro">The foundation of a wardrobe that
+                        works harder, without trying harder.</p></div><div
+                    class="bento"><a class="bento-main media"
+                        href="https://thedenimcompany.pk/collections/t-shirts"><img
+                            data-image="essentials" alt="T-shirt essentials"
+                            loading="lazy"><div><span>01 / EVERYDAY
+                                TEES</span><h3>Easy does it.</h3><span
+                                class="round-arrow"><svg><use
+                                        href="#i-up" /></svg></span></div></a><a
+                        class="bento-small media" href="#linen"><img
+                            data-image="linenShirt" alt="Lightweight shirts"
+                            loading="lazy"><div><span>02 / LIGHT
+                                LAYERS</span><h3>Keep it light.</h3></div></a><a
+                        class="bento-small media" href="#fit"><img
+                            data-image="straight" alt="Straight denim trousers"
+                            loading="lazy"><div><span>03 / EVERYDAY
+                                BOTTOMS</span><h3>Move
+                                freely.</h3></div></a></div></section>
+            <section class="dual shell" id="kids"><div
+                    class="dual-card kids-card"><p class="eyebrow">10 / SMALL
+                        PEOPLE, BIG STYLE</p><h2>Made for<br><em>little
+                            adventures.</em></h2><p>Play-ready pieces for the
+                        next generation.</p><a class="btn-solid"
+                        href="https://thedenimcompany.pk/collections/kids">Explore
+                        kids <svg><use href="#i-up" /></svg></a><span
+                        class="dual-index">TDC / KIDS</span></div><div
+                    id="accessories" class="dual-card accessory-card"><img
+                        data-image="bag" alt="Black denim laptop bag"
+                        loading="lazy"><div><p class="eyebrow">11 / THE
+                            FINISHING TOUCH</p><h2>Carry it <em>your
+                                way.</em></h2><a class="text-link"
+                            href="https://thedenimcompany.pk/collections/accessories">Explore
+                            accessories <svg><use
+                                    href="#i-up" /></svg></a></div></div></section>
+            <section class="section shell" id="style"><div
+                    class="section-head reveal d-flex"><div><p
+                            class="eyebrow">12 / THE STYLE JOURNAL</p><h2>Ways
+                            to <em>wear it.</em></h2></div><a class="text-link"
+                        href="https://thedenimcompany.pk/pages/baggy-pant-size-chart?view=how-to-style">Get
+                        more inspiration <svg><use
+                                href="#i-up" /></svg></a></div><div
+                    class="journal-grid"><article><a class="media journal-img"
+                            href="#look"><img data-image="jacket"
+                                alt="Layered denim styling"
+                                loading="lazy"></a><p class="eyebrow">01 /
+                            STYLING NOTES</p><h3>Double denim, done
+                            right.</h3><a class="text-link" href="#look">Get the
+                            look <svg><use
+                                    href="#i-up" /></svg></a></article><article><a
+                            class="media journal-img" href="#linen"><img
+                                data-image="linenPants"
+                                alt="Relaxed linen styling"
+                                loading="lazy"></a><p class="eyebrow">02 / THE
+                            LINEN EDIT</p><h3>Dress for the lighter days.</h3><a
+                            class="text-link" href="#linen">Explore the edit
+                            <svg><use
+                                    href="#i-up" /></svg></a></article><article><a
+                            class="media journal-img" href="#fit"><img
+                                data-image="baggy" alt="Baggy jeans styling"
+                                loading="lazy"></a><p class="eyebrow">03 / THE
+                            FIT GUIDE</p><h3>Room to be yourself.</h3><a
+                            class="text-link" href="#fit">Find your fit
+                            <svg><use
+                                    href="#i-up" /></svg></a></article></div></section>
+            <section class="service-strip shell"
+                aria-label="Customer support"><div><span>01 /</span><h3>Discover
+                        your fit.</h3><a href="#fit">Explore silhouettes
+                        ↗</a></div><div><span>02 /</span><h3>Here to
+                        help.</h3><a href="tel:+923057779738">0305 777 9738
+                        ↗</a></div><div><span>03 /</span><h3>Shop with
+                        clarity.</h3><a
+                        href="https://thedenimcompany.pk/policies/refund-policy">Shipping
+                        & exchanges ↗</a></div></section>
+            <section class="newsletter" id="newsletter"><div
+                    class="shell newsletter-inner"><div><p class="eyebrow">13 /
+                            GOOD THINGS IN YOUR INBOX</p><h2>Stay in <em>the
+                                loop.</em></h2><p>New drops, styling notes and
+                            the latest from TDC.</p></div><form
+                        id="newsletter-form"><label for="email">Your email
+                            address</label><div class="subscribe-field"><input
+                                id="email" type="email"
+                                placeholder="you@example.com" required><button
+                                type="submit" aria-label="Subscribe"><svg><use
+                                        href="#i-arrow" /></svg></button></div><p
+                            class="micro" id="newsletter-status"
+                            role="status">Demo signup — no email is sent to a
+                            server.</p></form></div></section>
+        </main><footer class="footer"><div class="shell"><div
+                    class="footer-grid"><div><a class="wordmark footer-logo"
+                            href="#top"><span>THE DENIM</span><span>COMPANY<span
+                                    class="logo-dot">.</span></span></a><p>Everyday
+                            clothing.<br>Individual
+                            expression.</p></div><div><h3>Explore</h3><a
+                            href="#new-in">New arrivals</a><a
+                            href="#denim">Denim</a><a href="#linen">Linen</a><a
+                            href="#essentials">Essentials</a></div><div><h3>Information</h3><a
+                            href="#fit">Fit guide</a><a
+                            href="https://thedenimcompany.pk/policies/refund-policy">Returns
+                            & shipping</a><a
+                            href="https://thedenimcompany.pk/policies/privacy-policy">Privacy
+                            policy</a><a
+                            href="https://thedenimcompany.pk/policies/terms-of-service">Terms
+                            of service</a></div><div><h3>Contact</h3><a
+                            href="tel:+923057779738">0305 777 9738</a><p>SITE,
+                            Karachi, Pakistan<br>10am – 7pm</p><a
+                            href="https://thedenimcompany.pk/">Visit original
+                            store ↗</a></div></div><div
+                    class="footer-bottom"><span>© <span id="year">2026</span>
+                        THE DENIM COMPANY.</span><span>PAKISTAN / PKR</span><a
+                        href="#top">BACK TO TOP ↑</a></div></div></footer>
+        <dialog id="panel" class="panel" aria-labelledby="panel-title"><div
+                class="panel-head"><h2 id="panel-title">Shopping bag</h2><button
+                    class="icon-btn" data-close
+                    aria-label="Close panel"><svg><use
+                            href="#i-close" /></svg></button></div><div
+                id="panel-body" class="panel-body"></div></dialog>
+        <dialog id="quick" class="quick-dialog"
+            aria-labelledby="quick-title"><button class="quick-close icon-btn"
+                data-quick-close aria-label="Close product details"><svg><use
+                        href="#i-close" /></svg></button><div
+                id="quick-body"></div></dialog>
+        <div id="toast" class="toast-message" role="status"
+            aria-live="polite"></div>
+        <noscript><p class="noscript">Enable JavaScript to use the product
+                catalog, image loader and shopping demo.</p></noscript>
+    </body></html>
